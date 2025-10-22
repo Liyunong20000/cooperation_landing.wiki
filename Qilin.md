@@ -5,6 +5,7 @@ After booting the robot, you need to wait for initialization. It will be about 3
 
 ```bash
 $ rosrun cooperation_landing keyboard_control.py
+```
 
 Keyboard control keys:
      q           w           e      
