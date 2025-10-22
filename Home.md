@@ -9,5 +9,5 @@ More detail：http://www.dragon.t.u-tokyo.ac.jp/
 - Xuanwu: **[this page](https://github.com/Liyunong20000/cooperation_landing/wiki/Xuanwu)**
 
 ## Ground robot(qilin)
-- Qilin:**[this page](https://github.com/Liyunong20000/cooperation_landing/wiki/Qilin)**
+- Qilin: **[this page](https://github.com/Liyunong20000/cooperation_landing/wiki/Qilin)**
 
