@@ -6,7 +6,7 @@ More detail：http://www.dragon.t.u-tokyo.ac.jp/
 # Robots
 ## Aerial robot(mini_quadrotor, xuanwu)
 - Please check: https://github.com/jsk-ros-pkg/jsk_aerial_robot
-- Xuanwu:
+- Xuanwu:**[this page](https://github.com/yourname/yourrepo/wiki/Special-Config)**
 
 ## Ground robot(qilin)
 - Qilin:
